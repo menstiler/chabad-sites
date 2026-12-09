@@ -231,14 +231,14 @@ function setUpFundraisingTicker() {
     const el = document.querySelector(".fs-ticker-heading-container");
     if (el) {
       observer.disconnect();
-      document.querySelector(".fs-countdown-widget").style.display = "none";
-      document.querySelector(".fs-ticker-countdown-heading").innerText =
-        "Donations being doubled till December 31";
+      // document.querySelector(".fs-countdown-widget").style.display = "none";
+      // document.querySelector(".fs-ticker-countdown-heading").innerText =
+      //   "Donations being doubled till December 31";
 
       const smallText = document.querySelector(".fs-ticker-heading-small");
       if (smallText)
-        smallText.textContent =
-          "Say Yes to Community, Say Yes to Connection, Say Yes to Continuity.";
+        smallText.innerHTML =
+          "You build Jewish Pride. You create Belonging.<br>You shape the Jewish future!";
     }
   });
 
@@ -254,9 +254,9 @@ function setUpFundraisingTicker() {
 
   // ----------- CONFIG -----------
   const images = [
-    "/media/images/1346/Lnln13461866.jpg",
-    "/media/images/1346/KkSI13461862.jpg",
-    "/media/images/1346/sJSe13461810.jpg",
+    "/media/images/1399/ZORU13998018.jpeg",
+    "/media/images/1399/jJcX13998015.jpeg",
+    "/media/images/1399/ooIh13998016.jpeg",
   ];
 
   // const mobileImages = [

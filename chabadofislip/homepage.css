@@ -1382,7 +1382,17 @@ body
   .fs-ticker-heading
   .fs-ticker-heading-small {
   color: #000650 !important;
-  font-size: 1.1em;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+body
+  #new-campaign-ticker-wrapper
+  .fs-ticker-container
+  .fs-ticker-heading-container
+  .fs-ticker-heading
+  .fs-ticker-heading-large {
+  text-align: center;
 }
 
 body.mobile #new-campaign-ticker-wrapper .fs-ticker-heading-small {
@@ -1403,4 +1413,20 @@ body
   .fs-ticker-countdown-container
   .fs-ticker-countdown-heading:before {
   display: none !important;
+}
+
+body
+  #new-campaign-ticker-wrapper
+  .fs-ticker-container
+  .fs-ticker-countdown-container
+  .fs-ticker-countdown-heading:after {
+  display: none !important;
+}
+
+body
+  #new-campaign-ticker-wrapper
+  .fs-ticker-container
+  .fs-ticker-countdown-container
+  .fs-ticker-countdown-heading {
+  padding-bottom: 0 !important;
 }
